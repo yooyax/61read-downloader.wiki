@@ -1,0 +1,1 @@
+|[版本](https://github.com/yooyax/61read-downloader/tree/main/releases)|[电报群](https://t.me/+PFnv9xHg9-FkNjU1)|

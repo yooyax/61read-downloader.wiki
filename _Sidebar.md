@@ -1,2 +1,7 @@
-- [版本](https://github.com/yooyax/61read-downloader/tree/main/releases)
-- [电报群](https://t.me/+PFnv9xHg9-FkNjU1)
+## [[首页|Home]]
+
+## [[中少快乐阅读网址]]
+
+## 相关信息
+
+* [[更新日志|Changelog]]
